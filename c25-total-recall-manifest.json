@@ -1,0 +1,22 @@
+{
+  "repo": "FacePrintPay/quantize",
+  "stack": [
+    ".json(4)",
+    ".md(3)",
+    ".yml(3)",
+    ".html(3)"
+  ],
+  "what_it_does": "Sovereign AI \u2014 quantize | Constellation-25",
+  "file_count": 19,
+  "gh_pages_url": "https://faceprintpay.github.io/quantize/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/llamacpp/tools/quantize/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/quantize/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/quantize/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-sovereign-product/src/llamacpp/tools/quantize/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-sovereign-product/src/quantize/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/quantize/README.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/llama.cpp/tools/quantize/README.md"
+  ],
+  "synced_at": "2026-12-21T21:25:13.965497"
+}
